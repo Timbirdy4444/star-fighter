@@ -1,4 +1,4 @@
-name: Build Neon Starfighter
+name: Build Neon Starfighter v1.2
 on:
   workflow_dispatch:
   push:
@@ -13,19 +13,194 @@ jobs:
       - name: Write game source
         shell: bash
         run: |
-          printf '%s' 'LyogTmVvbiBTdGFyZmlnaHRlciAtIG9yaWdpbmFsIFBTUCBhcmNhZGUgZ2FtZSAqLwojaWZkZWYgVVNFX1BTUFNESwojaW5jbHVkZSA8cHNwa2VybmVsLmg+CiNpbmNsdWRlIDxwc3BkaXNwbGF5Lmg+CiNpbmNsdWRlIDxwc3BjdHJsLmg+ClBTUF9NT0RVTEVfSU5GTygiTmVvbiBTdGFyZmlnaHRlciIsIDAsIDEsIDApOwpQU1BfTUFJTl9USFJFQURfQVRUUihQU1BfVEhSRUFEX0FUVFJfVVNFUik7CnR5cGVkZWYgU2NlQ3RybERhdGEgUGFkOwojZWxzZQp0eXBlZGVmIHN0cnVjdCB7IHVuc2lnbmVkIHN0YW1wLCBCdXR0b25zOyB1bnNpZ25lZCBjaGFyIEx4LEx5LHJlc2VydmVkWzZdOyB9IFBhZDsKZXh0ZXJuIGludCBzY2VEaXNwbGF5U2V0TW9kZShpbnQsaW50LGludCksc2NlRGlzcGxheVNldEZyYW1lQnVmKHZvaWQqLGludCxpbnQsaW50KSxzY2VEaXNwbGF5V2FpdFZibGFua1N0YXJ0KHZvaWQpOwpleHRlcm4gaW50IHNjZUN0cmxQZWVrQnVmZmVyUG9zaXRpdmUoUGFkKixpbnQpLHNjZUN0cmxTZXRTYW1wbGluZ01vZGUoaW50KSxzY2VLZXJuZWxFeGl0R2FtZSh2b2lkKTsKZXh0ZXJuIGludCBzY2VLZXJuZWxDcmVhdGVUaHJlYWQoY29uc3QgY2hhciosaW50KCopKHVuc2lnbmVkLHZvaWQqKSxpbnQsaW50LHVuc2lnbmVkLHZvaWQqKSxzY2VLZXJuZWxTdGFydFRocmVhZChpbnQsdW5zaWduZWQsdm9pZCopOwojZW5kaWYKI2luY2x1ZGUgImZvbnQuaCIKdHlwZWRlZiB1bnNpZ25lZCBzaG9ydCBVMTY7CiNkZWZpbmUgUkdCKHIsZyxiKSAoKFUxNikoKChyKT4+Myl8KCgoZyk+PjIpPDw1KXwoKChiKT4+Myk8PDExKSkpCiNkZWZpbmUgQkcgUkdCKDUsMTAsMjcpCiNkZWZpbmUgV0hJVEUgUkdCKDIzMiwyNDQsMjU1KQojZGVmaW5lIENZQU4gUkdCKDU4LDIzMCwyNTUpCiNkZWZpbmUgUElOSyBSR0IoMjU1LDY2LDEyNikKI2RlZmluZSBHT0xEIFJHQigyNTUsMjE4LDEwMCkKI2RlZmluZSBESU0gUkdCKDQyLDcxLDExMikKI2RlZmluZSBVUCAweDEwCiNkZWZpbmUgUklHSFQgMHgyMAojZGVmaW5lIERPV04gMHg0MAojZGVmaW5lIExFRlQgMHg4MAojZGVmaW5lIFNUQVJUIDgKI2RlZmluZSBTRUxFQ1QgMQojZGVmaW5lIENST1NTIDB4NDAwMAojZGVmaW5lIENJUkNMRSAweDIwMDAKI2RlZmluZSBUUklBTkdMRSAweDEwMDAKc3RhdGljIFUxNiAqZmI7CnN0YXRpYyBpbnQgZnJhbWUscHgscHksbGl2ZXMsc2NvcmUsYmVzdCxsZXZlbCxpbnYsY29vbCxzcGF3bixtb2RlLHNob3RjbG9jazsKc3RhdGljIHVuc2lnbmVkIHJuZz0weDgxMzdhYmNkLG9sZDsKc3RhdGljIGludCBzeFs2NF0sc3lbNjRdLHNzWzY0XTsKdHlwZWRlZiBzdHJ1Y3Qge2ludCB4LHksb24sa2luZDt9IE9iajsKc3RhdGljIE9iaiBlbmVtaWVzWzE4XSxzaG90c1szMl0sYmFkWzMyXTsKc3RhdGljIHVuc2lnbmVkIHJuZCh2b2lkKXtybmdePXJuZzw8MTM7cm5nXj1ybmc+PjE3O3JuZ149cm5nPDw1O3JldHVybiBybmc7fQpzdGF0aWMgaW50IGFiKGludCBuKXtyZXR1cm4gbjwwPy1uOm47fQpzdGF0aWMgaW50IGNsYW1wKGludCBuLGludCBsbyxpbnQgaGkpe3JldHVybiBuPGxvP2xvOm4+aGk/aGk6bjt9CnN0YXRpYyB2b2lkIHJlY3QoaW50IHgsaW50IHksaW50IHcsaW50IGgsVTE2IGMpe2ludCBpLGosZXg9eCt3LGV5PXkraDt4PWNsYW1wKHgsMCw0ODApO3k9Y2xhbXAoeSwwLDI3Mik7ZXg9Y2xhbXAoZXgsMCw0ODApO2V5PWNsYW1wKGV5LDAsMjcyKTtmb3Ioaj15O2o8ZXk7aisrKXtVMTYgKnA9ZmIraio1MTIreDtmb3IoaT14O2k8ZXg7aSsrKSpwKys9Yzt9fQpzdGF0aWMgdm9pZCB0ZXh0KGludCB4LGludCB5LGNvbnN0IGNoYXIgKnMsaW50IHosVTE2IGMpe2Zvcig7KnM7cysrLHgrPTgqeil7dW5zaWduZWQgaz0odW5zaWduZWQgY2hhcikqcztpbnQgaSxqO2lmKGs8MzJ8fGs+OTUpY29udGludWU7Zm9yKGo9MDtqPDg7aisrKWZvcihpPTA7aTw4O2krKylpZihmb250W2stMzJdW2pdJigxdTw8aSkpcmVjdCh4K2kqeix5K2oqeix6LHosYyk7fX0Kc3RhdGljIHZvaWQgY2VudGVyKGludCB5LGNvbnN0IGNoYXIgKnMsaW50IHosVTE2IGMpe2ludCBuPTA7d2hpbGUoc1tuXSluKys7dGV4dCgoNDgwLW4qOCp6KS8yLHkscyx6LGMpO30Kc3RhdGljIHZvaWQgbnVtYmVyKGludCB4LGludCB5LGludCB2LFUxNiBjKXtjaGFyIHNbN107aW50IGk7c1s2XT0wO2ZvcihpPTU7aT49MDtpLS0pe3NbaV09JzAnK3YlMTA7di89MTA7fXRleHQoeCx5LHMsMSxjKTt9CnN0YXRpYyB2b2lkIHNoaXAoaW50IHgsaW50IHkpe3JlY3QoeC0yLHktMTIsNSwyMixDWUFOKTtyZWN0KHgtNSx5LTYsMTEsMTMsQ1lBTik7cmVjdCh4LTExLHkrMiwyMyw4LENZQU4pO3JlY3QoeC0xMyx5KzYsNCw4LFdISVRFKTtyZWN0KHgrMTAseSs2LDQsOCxXSElURSk7cmVjdCh4LTIseS01LDUsNyxXSElURSk7cmVjdCh4LTMseSsxMSw3LDQrKGZyYW1lJjMpLEdPTEQpO30Kc3RhdGljIHZvaWQgZm9lKE9iaiAqZSl7VTE2IGM9ZS0+a2luZD9HT0xEOlBJTks7aW50IHg9ZS0+eCx5PWUtPnk7cmVjdCh4LTExLHktNSwyMywxMSxjKTtyZWN0KHgtNyx5LTksMTUsMTYsYyk7cmVjdCh4LTEzLHkrMiw0LDksYyk7cmVjdCh4KzEwLHkrMiw0LDksYyk7cmVjdCh4LTUseS0yLDMsNCxCRyk7cmVjdCh4KzMseS0yLDMsNCxCRyk7fQpzdGF0aWMgdm9pZCByZXNldCh2b2lkKXtpbnQgaTtweD0yNDA7cHk9MjMyO2xpdmVzPTM7c2NvcmU9MDtsZXZlbD0xO2ludj05MDtjb29sPTA7c3Bhd249MjU7c2hvdGNsb2NrPTYwO2ZvcihpPTA7aTwxODtpKyspZW5lbWllc1tpXS5vbj0wO2ZvcihpPTA7aTwzMjtpKyspc2hvdHNbaV0ub249YmFkW2ldLm9uPTA7bW9kZT0xO30Kc3RhdGljIHZvaWQgYWRkKE9iaiAqYSxpbnQgbixpbnQgeCxpbnQgeSxpbnQga2luZCl7aW50IGk7Zm9yKGk9MDtpPG47aSsrKWlmKCFhW2ldLm9uKXthW2ldLng9eDthW2ldLnk9eTthW2ldLm9uPTE7YVtpXS5raW5kPWtpbmQ7cmV0dXJuO319CnN0YXRpYyB2b2lkIGhpdCh2b2lkKXtpZihpbnZ8fG1vZGUhPTEpcmV0dXJuOy0tbGl2ZXM7aW52PTEwNTtweD0yNDA7cHk9MjMyO2lmKGxpdmVzPD0wKXttb2RlPTM7aWYoc2NvcmU+YmVzdCliZXN0PXNjb3JlO319CnN0YXRpYyB2b2lkIHVwZGF0ZShQYWQgKnApe3Vuc2lnbmVkIGI9cC0+QnV0dG9ucyxlZGdlPWImfm9sZDtpbnQgaSxqO29sZD1iO2ZyYW1lKys7CiBpZigoYiYoU1RBUlR8U0VMRUNUKSk9PShTVEFSVHxTRUxFQ1QpKXttb2RlPTQ7cmV0dXJuO30KIGlmKG1vZGU9PTB8fG1vZGU9PTMpe2lmKGVkZ2UmKENST1NTfFNUQVJUKSlyZXNldCgpO3JldHVybjt9CiBpZihlZGdlJlNUQVJUKXttb2RlPW1vZGU9PTI/MToyO3JldHVybjt9aWYobW9kZT09Mil7aWYoZWRnZSZDSVJDTEUpbW9kZT0wO3JldHVybjt9CiBpZigoYiZMRUZUKXx8cC0+THg8NzUpcHgtPTQ7aWYoKGImUklHSFQpfHxwLT5MeD4xODApcHgrPTQ7aWYoKGImVVApfHxwLT5MeTw3NSlweS09MztpZigoYiZET1dOKXx8cC0+THk+MTgwKXB5Kz0zOwogcHg9Y2xhbXAocHgsMTUsNDY1KTtweT1jbGFtcChweSwzOCwyNTMpO2lmKGludilpbnYtLTtpZihjb29sKWNvb2wtLTsKIGlmKChiJkNST1NTKSYmIWNvb2wpe2FkZChzaG90cywzMixweC01LHB5LTE0LDApO2FkZChzaG90cywzMixweCs1LHB5LTE0LDApO2Nvb2w9MTA7fQogbGV2ZWw9MStzY29yZS8yMDA7aWYobGV2ZWw+MTIpbGV2ZWw9MTI7CiBpZigtLXNwYXduPD0wKXthZGQoZW5lbWllcywxOCwyMCsoaW50KShybmQoKSU0NDApLDI0LChybmQoKSU0KT09MCk7c3Bhd249Y2xhbXAoNDgtbGV2ZWwqMywxMiw0OCk7fQogaWYoLS1zaG90Y2xvY2s8PTApe2ludCBzdGFydD0oaW50KShybmQoKSUxOCk7Zm9yKGk9MDtpPDE4O2krKyl7T2JqICplPSZlbmVtaWVzWyhzdGFydCtpKSUxOF07aWYoZS0+b24mJmUtPnk+MzAmJmUtPnk8MjEwKXthZGQoYmFkLDMyLGUtPngsZS0+eSsxMCwwKTticmVhazt9fXNob3RjbG9jaz1jbGFtcCg4MC1sZXZlbCo1LDIyLDgwKTt9CiBmb3IoaT0wO2k8MzI7aSsrKXtPYmogKnM9JnNob3RzW2ldO2lmKHMtPm9uKXtzLT55LT03O2lmKHMtPnk8MjIpcy0+b249MDt9fQogZm9yKGk9MDtpPDE4O2krKyl7T2JqICplPSZlbmVtaWVzW2ldO2lmKCFlLT5vbiljb250aW51ZTtlLT55Kz0xK2xldmVsLzQ7aWYoZS0+a2luZCYmKChmcmFtZStpKSYzKT09MCllLT54PWNsYW1wKGUtPngrKCgoZnJhbWUvNDUraSkmMSk/MjotMiksMTUsNDY1KTtpZihlLT55PjI4MSl7ZS0+b249MDtoaXQoKTtjb250aW51ZTt9aWYoYWIoZS0+eC1weCk8MjAmJmFiKGUtPnktcHkpPDE4JiYhaW52KXtlLT5vbj0wO2hpdCgpO2NvbnRpbnVlO31mb3Ioaj0wO2o8MzI7aisrKXtPYmogKnM9JnNob3RzW2pdO2lmKHMtPm9uJiZhYihzLT54LWUtPngpPDE0JiZhYihzLT55LWUtPnkpPDEyKXtzLT5vbj0wO2UtPm9uPTA7c2NvcmUrPWUtPmtpbmQ/MjU6MTA7YnJlYWs7fX19CiBmb3IoaT0wO2k8MzI7aSsrKXtPYmogKnM9JmJhZFtpXTtpZighcy0+b24pY29udGludWU7cy0+eSs9MytsZXZlbC81O2lmKHMtPnk+MjcyKXMtPm9uPTA7ZWxzZSBpZihhYihzLT54LXB4KTwxMCYmYWIocy0+eS1weSk8MTImJiFpbnYpe3MtPm9uPTA7aGl0KCk7fX0KIGlmKHNjb3JlPmJlc3QpYmVzdD1zY29yZTsKfQpzdGF0aWMgdm9pZCBkcmF3KHZvaWQpe2ludCBpO3JlY3QoMCwwLDQ4MCwyNzIsQkcpO2ZvcihpPTA7aTw2NDtpKyspe2ludCB5PShzeVtpXStmcmFtZSpzc1tpXSklMjcyO3JlY3Qoc3hbaV0seSxzc1tpXT09Mz8yOjEsc3NbaV0sc3NbaV09PTM/RElNOlJHQigyOCw0Myw3NykpO30KIGlmKG1vZGU9PTApe3JlY3QoMzIsMzYsNDE2LDIwMCxESU0pO3JlY3QoMzQsMzgsNDEyLDE5NixCRyk7Y2VudGVyKDU3LCJORU9OIiw1LENZQU4pO2NlbnRlcigxMDQsIlNUQVJGSUdIVEVSIiwzLFdISVRFKTtzaGlwKDI0MCwxNTcpO2NlbnRlcigxODEsIkNST1NTIC8gU1RBUlQgVE8gUExBWSIsMixHT0xEKTtjZW50ZXIoMjExLCJELVBBRCBNT1ZFICB8ICBYIEZJUkUiLDEsV0hJVEUpO3JldHVybjt9CiBmb3IoaT0wO2k8MTg7aSsrKWlmKGVuZW1pZXNbaV0ub24pZm9lKCZlbmVtaWVzW2ldKTtmb3IoaT0wO2k8MzI7aSsrKXtpZihzaG90c1tpXS5vbilyZWN0KHNob3RzW2ldLngtMSxzaG90c1tpXS55LTUsMywxMCxDWUFOKTtpZihiYWRbaV0ub24pcmVjdChiYWRbaV0ueC0yLGJhZFtpXS55LDUsOSxQSU5LKTt9aWYobGl2ZXM+MCYmKCFpbnZ8fChmcmFtZSY4KSkpc2hpcChweCxweSk7CiByZWN0KDAsMCw0ODAsMjEsUkdCKDEwLDIzLDQ4KSk7cmVjdCgwLDIxLDQ4MCwxLERJTSk7dGV4dCg5LDYsIlNDT1JFIiwxLENZQU4pO251bWJlcig1Niw2LHNjb3JlLFdISVRFKTt0ZXh0KDEzNCw2LCJCRVNUIiwxLENZQU4pO251bWJlcigxNzQsNixiZXN0LFdISVRFKTt0ZXh0KDI1Niw2LCJMRVZFTCIsMSxDWUFOKTtyZWN0KDMwNiw3LGxldmVsKjUsNixHT0xEKTt0ZXh0KDM4Niw2LCJMSVZFUyIsMSxXSElURSk7Zm9yKGk9MDtpPGxpdmVzO2krKylyZWN0KDQzMytpKjEzLDUsOSw5LFBJTkspOwogaWYobW9kZT09Mnx8bW9kZT09Myl7cmVjdCg2Miw3OSwzNTYsMTE3LERJTSk7cmVjdCg2NCw4MSwzNTIsMTEzLEJHKTtjZW50ZXIoOTEsbW9kZT09Mj8iUEFVU0VEIjoiR0FNRSBPVkVSIiwzLG1vZGU9PTI/Q1lBTjpQSU5LKTtpZihtb2RlPT0yKXtjZW50ZXIoMTM3LCJTVEFSVCBUTyBSRVNVTUUiLDIsV0hJVEUpO2NlbnRlcigxNjYsIkNJUkNMRSBGT1IgVElUTEUiLDEsR09MRCk7fWVsc2V7Y2VudGVyKDEzNywiRklOQUwgU0NPUkUiLDEsV0hJVEUpO251bWJlcigyMTYsMTUxLHNjb3JlLEdPTEQpO2NlbnRlcigxNzMsIkNST1NTIFRPIFRSWSBBR0FJTiIsMSxXSElURSk7fX0KfQpzdGF0aWMgaW50IHJ1bih1bnNpZ25lZCBhcmdzLHZvaWQgKmFyZyl7aW50IGksYnVmZmVyPTA7UGFkIHA7KHZvaWQpYXJnczsodm9pZClhcmc7Zm9yKGk9MDtpPDY0O2krKyl7c3hbaV09cm5kKCklNDgwO3N5W2ldPXJuZCgpJTI3Mjtzc1tpXT0xK3JuZCgpJTM7fW1vZGU9MDtzY2VEaXNwbGF5U2V0TW9kZSgwLDQ4MCwyNzIpO3NjZUN0cmxTZXRTYW1wbGluZ01vZGUoMSk7Zm9yKDs7KXtwLkJ1dHRvbnM9MDtwLkx4PXAuTHk9MTI4O3NjZUN0cmxQZWVrQnVmZmVyUG9zaXRpdmUoJnAsMSk7dXBkYXRlKCZwKTtpZihtb2RlPT00KWJyZWFrO2ZiPShVMTYgKikoMHg0NDAwMDAwMHUrYnVmZmVyKjB4NDQwMDB1KTtkcmF3KCk7c2NlRGlzcGxheVdhaXRWYmxhbmtTdGFydCgpO3NjZURpc3BsYXlTZXRGcmFtZUJ1Zigodm9pZCAqKSgweDA0MDAwMDAwdStidWZmZXIqMHg0NDAwMHUpLDUxMiwwLDApO2J1ZmZlcl49MTt9c2NlS2VybmVsRXhpdEdhbWUoKTtyZXR1cm4gMDt9CiNpZmRlZiBVU0VfUFNQU0RLCnN0YXRpYyBpbnQgZXhpdF9jYWxsYmFjayhpbnQgYXJnMSwgaW50IGFyZzIsIHZvaWQgKmNvbW1vbikgewogKHZvaWQpYXJnMTsgKHZvaWQpYXJnMjsgKHZvaWQpY29tbW9uOyBzY2VLZXJuZWxFeGl0R2FtZSgpOyByZXR1cm4gMDsKfQpzdGF0aWMgaW50IGNhbGxiYWNrX3RocmVhZChTY2VTaXplIGFyZ3MsIHZvaWQgKmFyZ3ApIHsKICh2b2lkKWFyZ3M7ICh2b2lkKWFyZ3A7CiBpbnQgY2IgPSBzY2VLZXJuZWxDcmVhdGVDYWxsYmFjaygiTmVvbkV4aXQiLCBleGl0X2NhbGxiYWNrLCAwKTsKIGlmIChjYiA+PSAwKSBzY2VLZXJuZWxSZWdpc3RlckV4aXRDYWxsYmFjayhjYik7CiBzY2VLZXJuZWxTbGVlcFRocmVhZENCKCk7IHJldHVybiAwOwp9CmludCBtYWluKHZvaWQpewogaW50IHRoID0gc2NlS2VybmVsQ3JlYXRlVGhyZWFkKCJOZW9uQ2FsbGJhY2tzIiwgY2FsbGJhY2tfdGhyZWFkLCAweDExLCAweDEwMDAsIFBTUF9USFJFQURfQVRUUl9VU0VSLCAwKTsKIGlmICh0aCA+PSAwKSBzY2VLZXJuZWxTdGFydFRocmVhZCh0aCwgMCwgMCk7CiByZXR1cm4gcnVuKDAsMCk7Cn0KI2Vsc2UKaW50IG1vZHVsZV9zdGFydCh1bnNpZ25lZCBhcmdzLHZvaWQgKmFyZyl7aW50IHRpZD1zY2VLZXJuZWxDcmVhdGVUaHJlYWQoIk5lb25HYW1lIixydW4sMzIsMHgxMDAwMCwweDgwMDAwMDAwLDApO2lmKHRpZDwwKXJldHVybiB0aWQ7cmV0dXJuIHNjZUtlcm5lbFN0YXJ0VGhyZWFkKHRpZCxhcmdzLGFyZyk7fQojZW5kaWYK' | base64 -d > game.c
+          cat > game.c <<'NEON_EOF'
+          /* Neon Starfighter - original PSP arcade game */
+          #ifdef USE_PSPSDK
+          #include <pspkernel.h>
+          #include <pspdisplay.h>
+          #include <pspctrl.h>
+          #include <pspdebug.h>
+          #include <pspge.h>
+          #include <pspiofilemgr.h>
+          #include <stdint.h>
+          #include <stdio.h>
+          #include <string.h>
+          PSP_MODULE_INFO("Neon Starfighter", 0, 1, 1);
+          PSP_MAIN_THREAD_ATTR(PSP_THREAD_ATTR_USER);
+          typedef SceCtrlData Pad;
+          #else
+          typedef struct { unsigned stamp, Buttons; unsigned char Lx,Ly,reserved[6]; } Pad;
+          extern int sceDisplaySetMode(int,int,int),sceDisplaySetFrameBuf(void*,int,int,int),sceDisplayWaitVblankStart(void);
+          extern int sceCtrlPeekBufferPositive(Pad*,int),sceCtrlSetSamplingMode(int),sceKernelExitGame(void);
+          extern int sceKernelCreateThread(const char*,int(*)(unsigned,void*),int,int,unsigned,void*),sceKernelStartThread(int,unsigned,void*);
+          #endif
+          #include "font.h"
+          typedef unsigned short U16;
+          #define RGB(r,g,b) ((U16)(((r)>>3)|(((g)>>2)<<5)|(((b)>>3)<<11)))
+          #define BG RGB(5,10,27)
+          #define WHITE RGB(232,244,255)
+          #define CYAN RGB(58,230,255)
+          #define PINK RGB(255,66,126)
+          #define GOLD RGB(255,218,100)
+          #define DIM RGB(42,71,112)
+          #define UP 0x10
+          #define RIGHT 0x20
+          #define DOWN 0x40
+          #define LEFT 0x80
+          #define START 8
+          #define SELECT 1
+          #define CROSS 0x4000
+          #define CIRCLE 0x2000
+          #define TRIANGLE 0x1000
+          static U16 *fb;
+          static U16 software_frame[512*272] __attribute__((aligned(64)));
+          static int frame,px,py,lives,score,best,level,inv,cool,spawn,mode,shotclock;
+          static unsigned rng=0x8137abcd,old;
+          static int sx[64],sy[64],ss[64];
+          typedef struct {int x,y,on,kind;} Obj;
+          static Obj enemies[18],shots[32],bad[32];
+          static unsigned rnd(void){rng^=rng<<13;rng^=rng>>17;rng^=rng<<5;return rng;}
+          static int ab(int n){return n<0?-n:n;}
+          static int clamp(int n,int lo,int hi){return n<lo?lo:n>hi?hi:n;}
+          static void rect(int x,int y,int w,int h,U16 c){int i,j,ex=x+w,ey=y+h;x=clamp(x,0,480);y=clamp(y,0,272);ex=clamp(ex,0,480);ey=clamp(ey,0,272);for(j=y;j<ey;j++){U16 *p=fb+j*512+x;for(i=x;i<ex;i++)*p++=c;}}
+          static void text(int x,int y,const char *s,int z,U16 c){for(;*s;s++,x+=8*z){unsigned k=(unsigned char)*s;int i,j;if(k<32||k>95)continue;for(j=0;j<8;j++)for(i=0;i<8;i++)if(font[k-32][j]&(1u<<i))rect(x+i*z,y+j*z,z,z,c);}}
+          static void center(int y,const char *s,int z,U16 c){int n=0;while(s[n])n++;text((480-n*8*z)/2,y,s,z,c);}
+          static void number(int x,int y,int v,U16 c){char s[7];int i;s[6]=0;for(i=5;i>=0;i--){s[i]='0'+v%10;v/=10;}text(x,y,s,1,c);}
+          static void ship(int x,int y){rect(x-2,y-12,5,22,CYAN);rect(x-5,y-6,11,13,CYAN);rect(x-11,y+2,23,8,CYAN);rect(x-13,y+6,4,8,WHITE);rect(x+10,y+6,4,8,WHITE);rect(x-2,y-5,5,7,WHITE);rect(x-3,y+11,7,4+(frame&3),GOLD);}
+          static void foe(Obj *e){U16 c=e->kind?GOLD:PINK;int x=e->x,y=e->y;rect(x-11,y-5,23,11,c);rect(x-7,y-9,15,16,c);rect(x-13,y+2,4,9,c);rect(x+10,y+2,4,9,c);rect(x-5,y-2,3,4,BG);rect(x+3,y-2,3,4,BG);}
+          static void reset(void){int i;px=240;py=232;lives=3;score=0;level=1;inv=90;cool=0;spawn=25;shotclock=60;for(i=0;i<18;i++)enemies[i].on=0;for(i=0;i<32;i++)shots[i].on=bad[i].on=0;mode=1;}
+          static void add(Obj *a,int n,int x,int y,int kind){int i;for(i=0;i<n;i++)if(!a[i].on){a[i].x=x;a[i].y=y;a[i].on=1;a[i].kind=kind;return;}}
+          static void hit(void){if(inv||mode!=1)return;--lives;inv=105;px=240;py=232;if(lives<=0){mode=3;if(score>best)best=score;}}
+          static void update(Pad *p){unsigned b=p->Buttons,edge=b&~old;int i,j;old=b;frame++;
+           if((b&(START|SELECT))==(START|SELECT)){mode=4;return;}
+           if(mode==0||mode==3){if(edge&(CROSS|START))reset();return;}
+           if(edge&START){mode=mode==2?1:2;return;}if(mode==2){if(edge&CIRCLE)mode=0;return;}
+           if((b&LEFT)||p->Lx<75)px-=4;if((b&RIGHT)||p->Lx>180)px+=4;if((b&UP)||p->Ly<75)py-=3;if((b&DOWN)||p->Ly>180)py+=3;
+           px=clamp(px,15,465);py=clamp(py,38,253);if(inv)inv--;if(cool)cool--;
+           if((b&CROSS)&&!cool){add(shots,32,px-5,py-14,0);add(shots,32,px+5,py-14,0);cool=10;}
+           level=1+score/200;if(level>12)level=12;
+           if(--spawn<=0){add(enemies,18,20+(int)(rnd()%440),24,(rnd()%4)==0);spawn=clamp(48-level*3,12,48);}
+           if(--shotclock<=0){int start=(int)(rnd()%18);for(i=0;i<18;i++){Obj *e=&enemies[(start+i)%18];if(e->on&&e->y>30&&e->y<210){add(bad,32,e->x,e->y+10,0);break;}}shotclock=clamp(80-level*5,22,80);}
+           for(i=0;i<32;i++){Obj *s=&shots[i];if(s->on){s->y-=7;if(s->y<22)s->on=0;}}
+           for(i=0;i<18;i++){Obj *e=&enemies[i];if(!e->on)continue;e->y+=1+level/4;if(e->kind&&((frame+i)&3)==0)e->x=clamp(e->x+(((frame/45+i)&1)?2:-2),15,465);if(e->y>281){e->on=0;hit();continue;}if(ab(e->x-px)<20&&ab(e->y-py)<18&&!inv){e->on=0;hit();continue;}for(j=0;j<32;j++){Obj *s=&shots[j];if(s->on&&ab(s->x-e->x)<14&&ab(s->y-e->y)<12){s->on=0;e->on=0;score+=e->kind?25:10;break;}}}
+           for(i=0;i<32;i++){Obj *s=&bad[i];if(!s->on)continue;s->y+=3+level/5;if(s->y>272)s->on=0;else if(ab(s->x-px)<10&&ab(s->y-py)<12&&!inv){s->on=0;hit();}}
+           if(score>best)best=score;
+          }
+          static void draw(void){int i;rect(0,0,480,272,BG);for(i=0;i<64;i++){int y=(sy[i]+frame*ss[i])%272;rect(sx[i],y,ss[i]==3?2:1,ss[i],ss[i]==3?DIM:RGB(28,43,77));}
+           if(mode==0){rect(32,36,416,200,DIM);rect(34,38,412,196,BG);center(57,"NEON",5,CYAN);center(104,"STARFIGHTER",3,WHITE);ship(240,157);center(181,"CROSS / START TO PLAY",2,GOLD);center(207,"D-PAD MOVE  |  X FIRE",1,WHITE);center(221,"V1.2 DIAGNOSTIC",1,GOLD);return;}
+           for(i=0;i<18;i++)if(enemies[i].on)foe(&enemies[i]);for(i=0;i<32;i++){if(shots[i].on)rect(shots[i].x-1,shots[i].y-5,3,10,CYAN);if(bad[i].on)rect(bad[i].x-2,bad[i].y,5,9,PINK);}if(lives>0&&(!inv||(frame&8)))ship(px,py);
+           rect(0,0,480,21,RGB(10,23,48));rect(0,21,480,1,DIM);text(9,6,"SCORE",1,CYAN);number(56,6,score,WHITE);text(134,6,"BEST",1,CYAN);number(174,6,best,WHITE);text(256,6,"LEVEL",1,CYAN);rect(306,7,level*5,6,GOLD);text(386,6,"LIVES",1,WHITE);for(i=0;i<lives;i++)rect(433+i*13,5,9,9,PINK);
+           if(mode==2||mode==3){rect(62,79,356,117,DIM);rect(64,81,352,113,BG);center(91,mode==2?"PAUSED":"GAME OVER",3,mode==2?CYAN:PINK);if(mode==2){center(137,"START TO RESUME",2,WHITE);center(166,"CIRCLE FOR TITLE",1,GOLD);}else{center(137,"FINAL SCORE",1,WHITE);number(216,151,score,GOLD);center(173,"CROSS TO TRY AGAIN",1,WHITE);}}
+          }
+          #ifdef USE_PSPSDK
+          static void logline(const char *stage, int result) {
+              char line[128];
+              int n=snprintf(line,sizeof(line),"%s: 0x%08X\n",stage,(unsigned)result);
+              SceUID fd=sceIoOpen("ms0:/neon12-log.txt",PSP_O_WRONLY|PSP_O_CREAT|PSP_O_APPEND,0777);
+              if(fd>=0) { if(n>0 && n<(int)sizeof(line)) sceIoWrite(fd,line,n); sceIoClose(fd); }
+          }
+          static void display_error(const char *stage, int code) {
+              logline(stage,code);
+              pspDebugScreenInit();
+              pspDebugScreenPrintf("Neon Starfighter v1.2\nDisplay error: %s\nCode: %08X\nPress HOME to exit.\n",stage,(unsigned)code);
+              for(;;) sceKernelDelayThread(100000);
+          }
+          static void checkpoint(const char *message, int value) {
+              logline(message,value);
+              pspDebugScreenClear();
+              pspDebugScreenPrintf("NEON STARFIGHTER v1.2\n\n%s\n\nCode: %08X\n",message,(unsigned)value);
+              sceKernelDelayThread(1500000);
+          }
+          static int run(unsigned args,void *arg) {
+              int i, rc, previous_mode=-1, release=0, tested=0;
+              Pad p;
+              (void)args; (void)arg;
+              uintptr_t base=(uintptr_t)sceGeEdramGetAddr();
+              if(!base) { display_error("VRAM unavailable",-1); return 1; }
+              volatile U16 *screen=(volatile U16 *)(base|0x40000000u);
+              /* Let the PSP SDK initialize the actual 16-bit framebuffer. */
+              pspDebugScreenInitEx((void*)screen,PSP_DISPLAY_PIXEL_FORMAT_565,1);
+              checkpoint("1. Display initialized",0);
+              fb=software_frame;
+              for(i=0;i<64;i++){sx[i]=rnd()%480;sy[i]=rnd()%272;ss[i]=1+rnd()%3;}
+              mode=0;
+              rc=sceCtrlSetSamplingCycle(0); logline("Controller cycle",rc);
+              rc=sceCtrlSetSamplingMode(PSP_CTRL_MODE_ANALOG); logline("Controller mode",rc);
+              for(;;) {
+                  memset(&p,0,sizeof(p)); p.Lx=p.Ly=128;
+                  rc=sceCtrlPeekBufferPositive(&p,1);
+                  if(rc<0) { p.Buttons=0; p.Lx=p.Ly=128; }
+                  if(!release) {
+                      if(!(p.Buttons&(START|CROSS))) release=1;
+                      p.Buttons=0;
+                  }
+                  if(!tested && mode==0 && (p.Buttons&(START|CROSS))) {
+                      checkpoint("2. Start button detected",0);
+                      update(&p);
+                      checkpoint("3. Game state initialized",mode);
+                      /* Check drawing separately from controller and update. */
+                      draw();
+                      checkpoint("4. First game frame drawn in RAM",mode);
+                      for(i=0;i<512*272;i++) screen[i]=fb[i];
+                      logline("First gameplay frame copied",0);
+                      sceKernelDelayThread(2000000);
+                      tested=1;
+                      release=0;
+                      old=0;
+                  } else update(&p);
+                  if(mode!=previous_mode){logline("Game mode",mode);previous_mode=mode;}
+                  if(mode==4)break;
+                  draw();
+                  rc=sceDisplayWaitVblankStart();
+                  if(rc<0) { display_error("Vblank",rc); return 1; }
+                  for(i=0;i<512*272;i++) screen[i]=fb[i];
+              }
+              sceKernelExitGame();return 0;
+          }
+          #endif
+          #ifdef USE_PSPSDK
+          static int exit_callback(int arg1, int arg2, void *common) {
+           (void)arg1; (void)arg2; (void)common; sceKernelExitGame(); return 0;
+          }
+          static int callback_thread(SceSize args, void *argp) {
+           (void)args; (void)argp;
+           int cb = sceKernelCreateCallback("NeonExit", exit_callback, 0);
+           if (cb >= 0) sceKernelRegisterExitCallback(cb);
+           sceKernelSleepThreadCB(); return 0;
+          }
+          int main(void){
+           SceUID fd=sceIoOpen("ms0:/neon12-log.txt",PSP_O_WRONLY|PSP_O_CREAT|PSP_O_TRUNC,0777);
+           if(fd>=0) sceIoClose(fd);
+           logline("main entered",0);
+           int th = sceKernelCreateThread("NeonCallbacks", callback_thread, 0x11, 0x1000, PSP_THREAD_ATTR_USER, 0);
+           if (th >= 0) sceKernelStartThread(th, 0, 0);
+           return run(0,0);
+          }
+          #endif
+          NEON_EOF
           printf '%s' 'c3RhdGljIGNvbnN0IHVuc2lnbmVkIGNoYXIgZm9udFs2NF1bOF09ewp7MCwwLDAsMCwwLDAsMCwwfSwKezIsMiwyLDIsMiwwLDAsMn0sCns2LDYsNiwwLDAsMCwwLDB9LAp7MjAsMTIsMTIsMzAsMTAsMzAsMTAsNn0sCnsyOCw0Miw0MiwxNCwyNCw0MCw0MiwyOH0sCns3OCw0Miw0MiwzMCwyNDAsMTY4LDE2NCwyMjh9LAp7MjgsMiwzNCwxMjQsMzQsMzQsMzQsNjB9LAp7MiwyLDIsMCwwLDAsMCwwfSwKezQsMiwyLDIsMiwyLDIsNH0sCnswLDEsMSwxLDEsMSwxLDB9LAp7MCwwLDAsOCw0MiwyOCwyMCwwfSwKezAsMCw4LDgsNjIsOCw4LDB9LAp7MCwwLDAsMCwwLDAsMCwxfSwKezAsMCwwLDAsMywwLDAsMH0sCnswLDAsMCwwLDAsMCwwLDJ9LAp7MiwyLDEsMSwxLDAsMCwwfSwKezI4LDU0LDM0LDM0LDM0LDM0LDU0LDI4fSwKezEyLDEwLDgsOCw4LDgsOCw4fSwKezEyLDE4LDE2LDE2LDgsNCwyLDMxfSwKezE0LDE3LDE2LDEyLDE2LDE3LDE3LDE0fSwKezE2LDI0LDIwLDIwLDE4LDYzLDE2LDE2fSwKezMwLDEsMSwxMywxOSwxNiwxNywxNH0sCnsyOCwzNiwzNCwzMCwzNCwzNCwzNCwyOH0sCnszMSwxNiw4LDgsNCw0LDIsMn0sCnsyOCwzNCwzNCwyOCwzNCwzNCwzNCwyOH0sCnsyOCwzNCwzNCwzNCw2MCwzNCwxOCwyOH0sCnswLDAsMiwwLDAsMCwwLDJ9LAp7MCwwLDIsMCwwLDAsMCwyfSwKezAsMCwwLDI0LDYsMiwxMiwxNn0sCnswLDAsMCwzMCwwLDMwLDAsMH0sCnswLDAsMCw2LDI0LDE2LDEyLDJ9LAp7MTIsMTgsMTgsMTYsOCw4LDAsOH0sCnsxMTIsMTQwLDExNiw3NCw3NCw0MiwyMTgsNH0sCns4LDEyLDIwLDE4LDMwLDM0LDM0LDMzfSwKezMwLDM0LDM0LDE4LDYyLDM0LDM0LDMwfSwKezU2LDY4LDY2LDIsMiw2Niw2OCw2MH0sCnszMCwzNCw2Niw2Niw2Niw2NiwzNCwzMH0sCns2MiwyLDIsMiwzMCwyLDIsNjJ9LAp7NjIsMiwyLDIsMzAsMiwyLDJ9LAp7NTYsMTAwLDY2LDIsMTE0LDY2LDEwMCw5Mn0sCns2Niw2Niw2Niw2NiwxMjYsNjYsNjYsNjZ9LAp7MiwyLDIsMiwyLDIsMiwyfSwKezE2LDE2LDE2LDE2LDE2LDE4LDE4LDEyfSwKezM0LDE4LDEwLDEwLDE0LDEwLDE4LDM0fSwKezIsMiwyLDIsMiwyLDIsNjJ9LAp7MTk4LDE5OCwxOTgsMTcwLDE3MCwxNzAsMTU0LDE0Nn0sCnszOCwzOCwzOCw0Miw0Miw0Miw1MCw1MH0sCns1Niw2OCwxMzAsMTMwLDEzMCwxMzAsNjgsNTZ9LAp7MzAsMzQsMzQsMzQsMzAsMiwyLDJ9LAp7NTYsNjgsMTMwLDEzMCwxMzAsMTMwLDY4LDI0OH0sCnszMCwzNCwzNCwzNCwzMCw1MCwzNCwzNH0sCnsyOCwzNCwyLDQsNTYsMzIsMzQsMjh9LAp7NjIsOCw4LDgsOCw4LDgsOH0sCnszNCwzNCwzNCwzNCwzNCwzNCwzNCwyOH0sCnszMywzNCwzNCwxOCwyMCwyMCwxMiw4fSwKezQ5LDUwLDUwLDQyLDE3MCwyMDIsMjA0LDE5Nn0sCnszNCwxOCwyMCwxMiwxMiwyMCwxOCwzNH0sCnszNCwzNCwyMCwyMCw4LDgsOCw4fSwKezYyLDMyLDE2LDgsOCw0LDIsNjJ9LAp7MiwyLDIsMiwyLDIsMiwyfSwKezAsMCwwLDEsMSwxLDEsMn0sCnsxLDEsMSwxLDEsMSwxLDF9LAp7MCwwLDEyLDEwLDEwLDE4LDAsMH0sCnswLDAsMCwwLDAsMCwwLDB9LAp9Ow==' | base64 -d > font.h
-          printf '%s' 'VEFSR0VUID0gbmVvbl9zdGFyZmlnaHRlcgpPQkpTID0gZ2FtZS5vCkNGTEFHUyA9IC1PMiAtRzAgLVdhbGwgLURVU0VfUFNQU0RLCkxJQlMgPSAtbHBzcGRpc3BsYXkgLWxwc3BjdHJsCkJVSUxEX1BSWCA9IDEKRVhUUkFfVEFSR0VUUyA9IEVCT09ULlBCUApQU1BfRUJPT1RfVElUTEUgPSBOZW9uIFN0YXJmaWdodGVyClBTUF9FQk9PVF9JQ09OID0gSUNPTjAuUE5HClBTUFNESyA6PSAkKHNoZWxsIHBzcC1jb25maWcgLS1wc3BzZGstcGF0aCkKaW5jbHVkZSAkKFBTUFNESykvbGliL2J1aWxkLm1hawo=' | base64 -d > Makefile
+          cat > Makefile <<'NEON_EOF'
+          TARGET = neon_starfighter
+          OBJS = game.o
+          CFLAGS = -O2 -G0 -Wall -DUSE_PSPSDK
+          LIBS = -lpspdebug -lpspdisplay -lpspge -lpspctrl
+          BUILD_PRX = 1
+          EXTRA_TARGETS = EBOOT.PBP
+          PSP_EBOOT_TITLE = Neon Starfighter v1.2
+          PSP_EBOOT_ICON = ICON0.PNG
+          PSPSDK := $(shell psp-config --pspsdk-path)
+          include $(PSPSDK)/lib/build.mak
+          NEON_EOF
           printf '%s' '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' | base64 -d > ICON0.PNG
       - name: Compile with PSPDEV
         run: docker run --rm -v "$PWD:/src" -w /src pspdev/pspdev:latest make
       - name: Package PSP game
         run: |
           test -s EBOOT.PBP
-          mkdir -p release/PSP/GAME/NeonStarfighter
-          cp EBOOT.PBP release/PSP/GAME/NeonStarfighter/
+          mkdir -p release/PSP/GAME/NeonStarfighter12
+          cp EBOOT.PBP release/PSP/GAME/NeonStarfighter12/
       - uses: actions/upload-artifact@v4
         with:
-          name: Neon_Starfighter_PSP
+          name: Neon_Starfighter_v12_PSP
           path: release/
           if-no-files-found: error
